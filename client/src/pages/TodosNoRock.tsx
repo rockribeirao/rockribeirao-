@@ -86,51 +86,6 @@ function LogoRow({ title, logos }: { title: string; logos: Logo[] }) {
   );
 }
 
-/** Inscrição no workshop: enviada direto para o Google Forms (conta rockribeirao.com.br); as respostas ficam na aba "Respostas" do formulário. */
-const WORKSHOP_FORM_ACTION = "https://docs.google.com/forms/d/e/1FAIpQLSeH4I1IiwF9yztpsJ8_sEnn8ruYuCmhr44FMl4b3yQBI5WSxQ/formResponse";
-const WORKSHOP_ENTRIES: Record<string, string> = {
-  nome: "entry.1139608307",
-  email: "entry.1402312928",
-  whatsapp: "entry.1691680644",
-  cidade: "entry.243778525",
-  perfil: "entry.983310483",
-  participacao: "entry.1721977840",
-};
-function WorkshopForm() {
-  const [state, setState] = useState<"idle" | "sending" | "ok" | "error">("idle");
-  async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-    const form = e.currentTarget;
-    setState("sending");
-    try {
-      const data = new FormData(form);
-      const body = new URLSearchParams();
-      for (const [campo, entry] of Object.entries(WORKSHOP_ENTRIES)) body.append(entry, String(data.get(campo) ?? ""));
-      // O Google não devolve resposta legível para outro domínio (no-cors); só falha se a rede falhar.
-      await fetch(WORKSHOP_FORM_ACTION, { method: "POST", mode: "no-cors", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body });
-      setState("ok");
-      form.reset();
-    } catch { setState("error"); }
-  }
-  return (
-    <form className="form" onSubmit={onSubmit} style={{ background: "#000", padding: 24 }}>
-      <h3 className="disp" style={{ fontSize: 32, color: MINT }}>Inscreva-se gratuitamente</h3>
-      <label className="field">Nome completo<input name="nome" type="text" autoComplete="name" required /></label>
-      <label className="field">E-mail<input name="email" type="email" autoComplete="email" required /></label>
-      <label className="field">WhatsApp (com DDD)<input name="whatsapp" type="tel" autoComplete="tel" required /></label>
-      <label className="field">Cidade<input name="cidade" type="text" autoComplete="address-level2" required /></label>
-      <label className="field">Você é<select name="perfil" required defaultValue=""><option value="" disabled>Selecione</option><option>Empreendedor(a)</option><option>Artista</option><option>Empreendedor(a) e artista</option><option>Outro</option></select></label>
-      <label className="field">Como pretende participar?<select name="participacao" required defaultValue=""><option value="" disabled>Selecione</option><option value="Presencial">Presencial (Secretaria Municipal de Cultura de Sertãozinho)</option><option value="Virtual">Virtual</option></select></label>
-      <label style={{ display: "flex", gap: 10, alignItems: "flex-start", fontSize: 14 }}><input name="autorizacao" type="checkbox" value="sim" required style={{ marginTop: 3 }} />Autorizo o uso dos meus dados para a organização do workshop e contato sobre o evento.</label>
-      <button type="submit" className="btn btn-purple" style={{ alignSelf: "flex-start" }} disabled={state === "sending"}>{state === "sending" ? "Enviando…" : "Quero me inscrever"}</button>
-      <p role="status" aria-live="polite" style={{ fontWeight: 700 }}>
-        {state === "ok" && "Inscrição recebida! Entraremos em contato com as informações do workshop."}
-        {state === "error" && "Não foi possível enviar. Tente pelo WhatsApp (16) 3185-0610."}
-      </p>
-    </form>
-  );
-}
-
 export default function TodosNoRock() {
   const [verTodas, setVerTodas] = useState(false);
   const fotos = verTodas ? galeria : galeria.slice(0, 24);
@@ -191,26 +146,6 @@ export default function TodosNoRock() {
             </div>
           </div>
           <img src={`${BASE}/tnr-hero-bg.jpg.jpg`} alt="Público em frente ao palco do Festival Todos no Rock" style={{ width: "100%", height: "100%", minHeight: 420, objectFit: "cover", display: "block" }} />
-        </section>
-
-        {/* WORKSHOP DE GESTÃO CULTURAL */}
-        <section id="workshop" className="s s-purple">
-          <div className="wrap" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: 48, alignItems: "center" }}>
-            <div style={{ display: "flex", flexDirection: "column", gap: 22 }}>
-              <p style={{ fontWeight: 800, color: "#ece6fb" }}>Workshop gratuito · Projeto Todos no Rock</p>
-              <h2 className="disp" style={{ fontSize: "clamp(44px, 5vw, 72px)" }}>Workshop de Gestão Cultural para Empreendedores e Artistas</h2>
-              <div className="badges">
-                <span className="badge b-ink">Terça-feira, 24 de novembro</span>
-                <span className="badge b-ink">19h</span>
-                <span className="badge" style={{ background: MINT, color: "#000" }}>Inscrições gratuitas</span>
-              </div>
-              <p className="body" style={{ color: "#ece6fb" }}>Participe virtualmente ou presencialmente na Secretaria Municipal de Cultura de Sertãozinho.</p>
-              <WorkshopForm />
-            </div>
-            <div style={{ display: "flex", flexDirection: "column", gap: 28, alignItems: "center" }}>
-            <img src={`${BASE}/tnr-workshop-gestao-cultural.jpg`} alt="Arte do Workshop de Gestão Cultural para Empreendedores e Artistas, terça-feira 24 de novembro às 19h, Secretaria Municipal de Cultura de Sertãozinho" style={{ width: "100%", maxWidth: 520, height: "auto", display: "block", justifySelf: "center", boxShadow: `14px 14px 0 ${MINT}` }} />
-            </div>
-          </div>
         </section>
 
         {/* O FESTIVAL */}
