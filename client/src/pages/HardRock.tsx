@@ -137,7 +137,7 @@ export default function HardRock() {
                   <li key={`${h.iso}-${k}`} style={{ display: "grid", gridTemplateColumns: "72px 1fr", gap: "4px 16px", padding: "12px 0", borderTop: "2px solid #000", alignItems: "baseline" }}>
                     <span style={{ fontWeight: 800, fontSize: 15 }}>{String(d).padStart(2, "0")} {MONTH_ABBR[m]}</span>
                     <span style={{ display: "flex", flexDirection: "column", gap: 2, minWidth: 0 }}>
-                      <strong style={{ fontSize: 17, lineHeight: 1.3, fontWeight: 800 }}>{h.title}</strong>
+                      <strong style={{ fontSize: 17, lineHeight: 1.3, fontWeight: 800 }}>{h.title.toLocaleUpperCase("pt-BR")}</strong>
                       {h.ns && <span style={{ alignSelf: "flex-start", marginTop: 4, background: NS_COLOR, color: "#fff", fontSize: 12, fontWeight: 800, padding: "3px 8px" }}>Parceria North Star</span>}
                     </span>
                   </li>
