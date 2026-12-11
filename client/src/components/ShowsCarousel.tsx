@@ -27,7 +27,7 @@ export function ShowsCarousel({ agendaHref = "#agenda" }: { agendaHref?: string 
   return (
     <>
         {cur && (
-          <section id="ingressos" className="s-black rule-top" style={{ padding: "32px 0 40px" }} aria-label="Ingressos à venda">
+          <section id="ingressos" className="s-black" style={{ padding: "32px 0 40px" }} aria-label="Ingressos à venda">
             <div style={{ maxWidth: 1400, margin: "0 auto", padding: "0 24px" }}>
               {/* Carrossel: o show atual no centro e os vizinhos aparecendo nas laterais, esmaecidos. */}
               <div style={{ position: "relative" }}>

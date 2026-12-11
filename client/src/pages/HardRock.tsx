@@ -42,6 +42,8 @@ export default function HardRock() {
     <div className="rr">
       <RRHeader current="hr" />
       <main>
+        <ShowsCarousel />
+
         <section style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))" }}>
           <div className="s-red" style={{ padding: "64px clamp(24px, 5vw, 72px)", display: "flex", flexDirection: "column", gap: 24, justifyContent: "flex-end" }}>
             <p style={{ fontSize: 19, fontWeight: 800 }}>Hard Rock Cafe Ribeirão Preto</p>
@@ -58,8 +60,6 @@ export default function HardRock() {
           </div>
           <img className="ev-hero-img" src="/Guns%20Cover%20Brasil.jpg" alt="Show do Guns N' Roses Cover Brasil no Hard Rock Cafe" />
         </section>
-
-        <ShowsCarousel />
 
         <section id="agenda" className="s s-black">
           <div className="wrap" style={{ display: "flex", flexDirection: "column", gap: 40 }}>
