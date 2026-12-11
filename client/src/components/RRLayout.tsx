@@ -55,7 +55,7 @@ export function RRFooter({ extra }: { extra?: ReactNode }) {
             <h3>Rock Ribeirão</h3>
             <ul>
               <li><a href={rrHref("/")}>Início</a></li>
-              <li><a href={rrHref("/#ingressos")}>Ingressos</a></li>
+              <li><a href={rrHref("/hardrock#ingressos")}>Ingressos</a></li>
               <li><a href={rrHref("/#patrocine")}>Como patrocinar</a></li>
               <li><a href={rrHref("/#contato")}>Contato</a></li>
             </ul>
