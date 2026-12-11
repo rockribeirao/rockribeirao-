@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { RRHeader, RRFooter } from "@/components/RRLayout";
+import { ShowsCarousel } from "@/components/ShowsCarousel";
 import { historicoHardRock, HISTORICO_ATE } from "@/data/historicoHardRock";
 import { getFutureShows, getPastHardRockShows, galleryPhotos, parseDate, weekday, MONTH_ABBR } from "@/data/shows";
 
@@ -57,6 +58,8 @@ export default function HardRock() {
           </div>
           <img className="ev-hero-img" src="/Guns%20Cover%20Brasil.jpg" alt="Show do Guns N' Roses Cover Brasil no Hard Rock Cafe" />
         </section>
+
+        <ShowsCarousel />
 
         <section id="agenda" className="s s-black">
           <div className="wrap" style={{ display: "flex", flexDirection: "column", gap: 40 }}>
