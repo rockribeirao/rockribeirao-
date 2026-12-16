@@ -15,6 +15,11 @@
       "source": "/projetos/rock-simphony",
       "destination": "/#projetos",
       "permanent": false
+    },
+    {
+      "source": "/projetos/todos-no-samba",
+      "destination": "/projetos/todos-no-jazz-blues-country",
+      "permanent": true
     }
   ]
 }

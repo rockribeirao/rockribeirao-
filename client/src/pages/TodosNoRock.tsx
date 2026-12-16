@@ -318,7 +318,7 @@ export default function TodosNoRock() {
           <div className="wrap" style={{ display: "flex", flexDirection: "column", gap: 20 }}>
             <h2 className="disp" style={{ fontSize: "clamp(36px, 4vw, 56px)" }}>A família Todos no…</h2>
             <div>
-              {[["todos-no-samba", "Todos no Samba", "Festival de samba e economia criativa"], ["todos-no-sertanejo", "Todos no Sertanejo", "Festival de música sertaneja e economia criativa"]].map(([slug, name, desc], k) => (
+              {[["todos-no-jazz-blues-country", "Todos no Jazz, Blues e Country", "Festival de jazz, blues, country e economia criativa"], ["todos-no-sertanejo", "Todos no Sertanejo", "Festival de música sertaneja e economia criativa"]].map(([slug, name, desc], k) => (
                 <a key={slug} href={projetoHref(slug)} style={{ display: "flex", flexWrap: "wrap", alignItems: "baseline", justifyContent: "space-between", gap: "8px 24px", padding: "18px 0", borderTop: `2px solid ${MINT}`, borderBottom: k === 1 ? `2px solid ${MINT}` : undefined, textDecoration: "none" }}>
                   <span className="disp" style={{ fontSize: "clamp(36px, 4vw, 60px)" }}>{name}</span>
                   <span className="muted">{desc}</span>

@@ -26,7 +26,7 @@ const HRW_END = new Date("2026-11-22T06:00:00-03:00").getTime();
 // Lista leve dos projetos (os textos completos ficam em data/projetos.ts).
 const PROJETOS: [string, string][] = [
   ["todos-no-rock", "Festival Todos no Rock"],
-  ["todos-no-samba", "Festival Todos no Samba"],
+  ["todos-no-jazz-blues-country", "Festival Todos no Jazz, Blues e Country"],
   ["todos-no-sertanejo", "Festival Todos no Sertanejo"],
   ["acustico-br-rock-banda", "Acústico BR Rock Banda"],
   ["estacao-do-samba", "Estação do Samba"],

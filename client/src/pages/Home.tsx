@@ -33,7 +33,7 @@ export default function Home() {
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: 36 }}>
               {[
                 ["Shows", "Produção completa: artistas, palco, divulgação, bilheteria e acerto final. Mais de 180 shows no Hard Rock Cafe."],
-                ["Festivais", "Festivais gratuitos de rock, samba e sertanejo em praça pública, com oficinas e acessibilidade."],
+                ["Festivais", "Festivais gratuitos de rock, jazz, blues, country e sertanejo em praça pública, com oficinas e acessibilidade."],
                 ["Projetos incentivados", "Oito projetos aprovados na Lei Rouanet, prontos para receber patrocínio."],
                 ["Gestão de projetos culturais", "Para prefeituras e instituições: elaboração, captação, execução e prestação de contas."],
               ].map(([t, d]) => (
