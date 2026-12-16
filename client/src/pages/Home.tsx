@@ -16,7 +16,7 @@ export default function Home() {
         <section className="s s-red">
           <div className="wrap" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: 48, alignItems: "center" }}>
             <div style={{ display: "flex", flexDirection: "column", gap: 28 }}>
-              <h1 className="disp" style={{ fontSize: "clamp(46px, 5.6vw, 86px)" }}>Rock, jazz, blues, samba, sertanejo e orquestra. A gente monta o palco onde o público está.</h1>
+              <h1 className="disp" style={{ fontSize: "clamp(46px, 5.6vw, 86px)" }}>Rock, jazz, blues, country, samba, sertanejo e orquestra. A gente monta o palco onde o público está.</h1>
               <p className="lede">Somos uma produtora cultural do interior de São Paulo. Fazemos shows, festivais gratuitos e projetos aprovados nas leis de incentivo, da ideia ao palco e do palco à prestação de contas.</p>
               <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
                 <a className="btn btn-ink" href="#projetos">Ver os projetos</a>
