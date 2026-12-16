@@ -275,7 +275,7 @@ export default function TodosNoRock() {
               </li>
               <li style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "8px 24px", padding: "20px 0", borderTop: `2px solid ${LILAC}`, borderBottom: `2px solid ${LILAC}` }}>
                 <span className="disp" style={{ fontSize: "clamp(32px, 4vw, 52px)", flex: "1 1 320px" }}>Próximas edições</span>
-                <span className="muted" style={{ flex: "1 1 260px" }}>Lei Rouanet e ProAC aprovados · cidade e data definidas com o patrocinador</span>
+                <span className="muted" style={{ flex: "1 1 260px" }}>Lei Rouanet aprovada · cidade e data definidas com o patrocinador</span>
                 <span className="badge" style={{ background: LILAC, color: "#000" }}>Captação em andamento</span>
               </li>
             </ul>
@@ -289,7 +289,7 @@ export default function TodosNoRock() {
               <p style={{ fontWeight: 800, color: MINT }}>Próximas edições</p>
               <h2 className="disp" style={{ fontSize: "clamp(52px, 6.4vw, 100px)" }}>Leve o Todos no Rock para a sua marca</h2>
               <p className="lede" style={{ color: "#ece6fb" }}>O festival é gratuito, itinerante e viabilizado por incentivo cultural. Prefeituras, secretarias de cultura e empresas podem trazer o festival para sua cidade ou apoiar as próximas edições. A cidade, o espaço e a data são definidos junto com o patrocinador.</p>
-              <div className="badges"><span className="badge b-rouanet">Lei Rouanet · PRONAC 262753</span><span className="badge b-proac">ProAC ICMS · 35057</span></div>
+              <div className="badges"><span className="badge b-rouanet">Lei Rouanet · PRONAC 262753</span></div>
               <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
                 <a className="btn btn-ink" href={pdfHref} download={pdfName("todos-no-rock")}><DownloadIcon />Baixar apresentação (PDF)</a>
                 <a className="btn btn-line" href="#contato">Quero patrocinar</a>
@@ -303,7 +303,7 @@ export default function TodosNoRock() {
           <div className="wrap" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: 56 }}>
             <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
               <h2 className="disp" style={{ fontSize: "clamp(44px, 5vw, 72px)" }}>Sua marca no festival</h2>
-              <p className="body muted">Pela Lei Rouanet, empresas tributadas pelo lucro real destinam parte do Imposto de Renda devido. Pelo ProAC ICMS, empresas que recolhem ICMS no estado de São Paulo destinam parte do imposto estadual.</p>
+              <p className="body muted">Pela Lei Rouanet, empresas tributadas pelo lucro real destinam parte do Imposto de Renda devido.</p>
               <p className="body" style={{ fontWeight: 700 }}>Exemplos de contrapartidas. O pacote é negociado caso a caso, conforme a cota de patrocínio.</p>
               <div style={{ display: "flex", gap: 24, alignItems: "center" }}>
                 <img src={`${BASE}/rouanet.png`} alt="Lei Rouanet" style={{ height: 44, objectFit: "contain" }} />

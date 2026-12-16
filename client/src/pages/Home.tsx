@@ -34,7 +34,7 @@ export default function Home() {
               {[
                 ["Shows", "Produção completa: artistas, palco, divulgação, bilheteria e acerto final. Mais de 180 shows no Hard Rock Cafe."],
                 ["Festivais", "Festivais gratuitos de rock, samba e sertanejo em praça pública, com oficinas e acessibilidade."],
-                ["Projetos incentivados", "Nove projetos aprovados na Lei Rouanet e no ProAC, prontos para receber patrocínio."],
+                ["Projetos incentivados", "Oito projetos aprovados na Lei Rouanet, prontos para receber patrocínio."],
                 ["Gestão de projetos culturais", "Para prefeituras e instituições: elaboração, captação, execução e prestação de contas."],
               ].map(([t, d]) => (
                 <div key={t} style={{ display: "flex", flexDirection: "column", gap: 12, paddingTop: 18, borderTop: "3px solid #fff" }}>
@@ -86,10 +86,6 @@ export default function Home() {
                 <div style={{ background: "#000", padding: 24, display: "flex", flexDirection: "column", gap: 10 }}>
                   <span className="badge b-rouanet" style={{ alignSelf: "flex-start" }}>Lei Rouanet</span>
                   <p style={{ color: "#d6d6d6", fontSize: 16 }}>Imposto de Renda. Para empresas no lucro real, até 4% do IR devido. Pessoas físicas também podem apoiar.</p>
-                </div>
-                <div style={{ background: "#000", padding: 24, display: "flex", flexDirection: "column", gap: 10 }}>
-                  <span className="badge b-proac" style={{ alignSelf: "flex-start" }}>ProAC ICMS</span>
-                  <p style={{ color: "#d6d6d6", fontSize: 16 }}>ICMS paulista. Para empresas contribuintes de ICMS no estado de São Paulo.</p>
                 </div>
               </div>
             </div>

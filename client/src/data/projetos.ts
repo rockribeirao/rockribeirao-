@@ -1,9 +1,11 @@
-// Projetos culturais aprovados (Lei Rouanet e ProAC) apresentados no site.
+// Projetos culturais aprovados na Lei Rouanet apresentados no site.
+// Projetos com `off: true` ficam fora do site (dados mantidos para poder voltar).
 // Regra: nunca citar a cidade/local de execução — ela é definida com o patrocinador.
 // Imagens e PDF de cada projeto ficam em client/public/projetos/<slug>/.
 
 export type Law = { label: string; kind: "rouanet" | "proac" | "free" | "info" };
 export type Projeto = {
+  off?: boolean;
   slug: string;
   group: "festivais" | "shows" | "formacao";
   name: string;
@@ -28,7 +30,7 @@ export const GROUPS = {
   formacao: { title: "Formação e patrimônio", label: "Formação e patrimônio" },
 } as const;
 
-export const projetos: Projeto[] = [
+const todosProjetos: Projeto[] = [
   {
     slug: "todos-no-rock", group: "festivais",
     name: "Festival Todos no Rock", shortName: "Todos no Rock", billName: "Todos no Rock",
@@ -38,8 +40,8 @@ export const projetos: Projeto[] = [
     about: "O Festival Todos no Rock leva bandas de rock a praças e espaços públicos, com estrutura profissional de palco, som e iluminação. Além dos shows, o festival promove oficinas e encontros com artistas, incentiva a música independente e forma novas plateias.",
     facts: [{ v: "Gratuito", k: "entrada franca, em espaço público" }, { v: "Ao vivo", k: "bandas autorais e tributos" }, { v: "Oficinas", k: "e encontros com artistas" }, { v: "Livre", k: "classificação indicativa" }],
     items: [{ t: "Shows", d: "Bandas autorais e tributos aos grandes nomes do rock, com destaque para os artistas da região." }, { t: "Oficinas", d: "Ações formativas para músicos, técnicos e novos produtores." }, { t: "Estrutura", d: "Palco, som e iluminação profissionais, com equipe técnica completa." }, { t: "Acessibilidade", d: "Acessibilidade física e comunicacional para pessoas com deficiência." }],
-    laws: [{ label: "Lei Rouanet · PRONAC 262753", kind: "rouanet" }, { label: "ProAC ICMS · 35057", kind: "proac" }, { label: "Gratuito", kind: "free" }],
-    lawText: "O aporte pode ser feito pela Lei Rouanet (Imposto de Renda) ou pelo ProAC (ICMS), conforme o imposto da sua empresa.",
+    laws: [{ label: "Lei Rouanet · PRONAC 262753", kind: "rouanet" }, { label: "Gratuito", kind: "free" }],
+    lawText: "O aporte é feito pela Lei Rouanet, com parte do Imposto de Renda devido da sua empresa.",
     alts: { capa: "Banda de rock em palco de festival com o público de braços erguidos", a: "Oficina de guitarra para jovens", b: "Intérprete de Libras ao lado do palco" },
   },
   {
@@ -77,11 +79,12 @@ export const projetos: Projeto[] = [
     about: "Um espetáculo intimista que relê clássicos do rock nacional com violão, contrabaixo acústico, percussão orgânica e vozes em harmonia. Além dos shows, o projeto leva oficinas, rodas de conversa e mediação artística, com atenção especial à juventude e às cidades do interior.",
     facts: [{ v: "5", k: "apresentações gratuitas" }, { v: "4.000", k: "pessoas de público previsto" }, { v: "Acústico", k: "formato com banda" }, { v: "Livre", k: "classificação indicativa" }],
     items: [{ t: "Shows", d: "Clássicos do rock brasileiro com arranjos originais em formato acústico." }, { t: "Fernando Quesada", d: "Participação especial de uma referência do rock nacional." }, { t: "Oficinas e conversas", d: "Oficinas, rodas de conversa e mediação artística com o público." }, { t: "Conteúdo digital", d: "Registro dos shows e conteúdo acessível para as redes." }],
-    laws: [{ label: "Lei Rouanet · PRONAC 2511197", kind: "rouanet" }, { label: "ProAC ICMS · 55393", kind: "proac" }, { label: "Gratuito", kind: "free" }],
-    lawText: "O aporte pode ser feito pela Lei Rouanet (Imposto de Renda) ou pelo ProAC (ICMS), conforme o imposto da sua empresa. Projeto em parceria com a North Star Concerts.",
+    laws: [{ label: "Lei Rouanet · PRONAC 2511197", kind: "rouanet" }, { label: "Gratuito", kind: "free" }],
+    lawText: "O aporte é feito pela Lei Rouanet, com parte do Imposto de Renda devido da sua empresa. Projeto em parceria com a North Star Concerts.",
     alts: { capa: "Banda acústica sentada em banquinhos diante do público", a: "Violão e cajón no palco", b: "Roda de conversa entre músicos e público" },
   },
   {
+    off: true, // fora do site desde 15/12/2026 (projeto só ProAC)
     slug: "rock-simphony", group: "shows",
     name: "Rock Simphony", shortName: "Rock Simphony", billName: "Rock Simphony",
     card: "Banda de rock e orquestra no mesmo palco, com arranjos sinfônicos inéditos.",
@@ -156,6 +159,8 @@ export const projetos: Projeto[] = [
     alts: { capa: "Exposição sobre a história da cerveja com tachos de cobre e fotos antigas", a: "Mãos de cervejeiro artesanal com cevada e lúpulo", b: "Apresentação musical em festival cervejeiro" },
   },
 ];
+
+export const projetos = todosProjetos.filter((p) => !p.off);
 
 export const CONTRAPARTIDAS = [
   "Marca em todo o material de divulgação",

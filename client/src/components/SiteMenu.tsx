@@ -29,7 +29,6 @@ const PROJETOS: [string, string][] = [
   ["todos-no-samba", "Festival Todos no Samba"],
   ["todos-no-sertanejo", "Festival Todos no Sertanejo"],
   ["acustico-br-rock-banda", "Acústico BR Rock Banda"],
-  ["rock-simphony", "Rock Simphony"],
   ["estacao-do-samba", "Estação do Samba"],
   ["especial-de-natal", "Especial de Natal"],
   ["agrocult", "AgroCult"],

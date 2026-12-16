@@ -50,10 +50,10 @@ const SITE = "https://www.rockribeirao.com.br";
 
 // Páginas dos projetos: nome e descrição usados na prévia do link.
 const PROJETOS: Record<string, [string, string]> = {
-  "todos-no-rock": ["Festival Todos no Rock", "Rock ao vivo em praça pública: bandas autorais e tributos aos grandes nomes, oficinas e estrutura de festival grande. Gratuito. Lei Rouanet e ProAC aprovados."],
+  "todos-no-rock": ["Festival Todos no Rock", "Rock ao vivo em praça pública: bandas autorais e tributos aos grandes nomes, oficinas e estrutura de festival grande. Gratuito. Lei Rouanet aprovada."],
   "todos-no-samba": ["Festival Todos no Samba", "Um dia de samba em praça pública, com grupos da região, oficinas e uma vitrine da economia criativa local. Lei Rouanet aprovada."],
   "todos-no-sertanejo": ["Festival Todos no Sertanejo", "As raízes e as vertentes da música sertaneja em praça pública, com bandas regionais, oficinas e vitrine da economia criativa. Lei Rouanet aprovada."],
-  "acustico-br-rock-banda": ["Acústico BR Rock Banda", "Os grandes clássicos do rock nacional em formato acústico com banda, com participação especial de Fernando Quesada. Lei Rouanet e ProAC aprovados."],
+  "acustico-br-rock-banda": ["Acústico BR Rock Banda", "Os grandes clássicos do rock nacional em formato acústico com banda, com participação especial de Fernando Quesada. Lei Rouanet aprovada."],
   "rock-simphony": ["Rock Simphony", "Banda de rock e orquestra no mesmo palco: clássicos do rock nacional e internacional em arranjos sinfônicos inéditos. ProAC aprovado."],
   "estacao-do-samba": ["Estação do Samba", "Domingos de roda de samba, com mestres de percussão, grupo anfitrião e convidados, além de oficinas abertas ao público. Lei Rouanet aprovada."],
   "especial-de-natal": ["Especial de Natal", "Dez dias de Natal na praça: música, teatro, dança, cenografia iluminada e show de abertura com artista nacional. Lei Rouanet aprovada."],

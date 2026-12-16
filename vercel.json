@@ -10,6 +10,11 @@
       "source": "/rockrising",
       "destination": "/",
       "permanent": false
+    },
+    {
+      "source": "/projetos/rock-simphony",
+      "destination": "/#projetos",
+      "permanent": false
     }
   ]
 }
