@@ -27,7 +27,25 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="s s-black">
+        <section id="circuito" className="s s-black">
+          <div className="wrap" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: 48, alignItems: "center" }}>
+            <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
+              <p style={{ fontSize: 17, fontWeight: 800, color: "#ffd23f" }}>Destaque · Kiss FM 105.3 Ribeirão Preto</p>
+              <h2 className="disp" style={{ fontSize: "clamp(44px, 5vw, 76px)" }}>Desafio Circuito Rock Nacional</h2>
+              <p className="lede">Toda semana duas bandas de rock nacional se enfrentam e o público decide no voto, de segunda a sexta, no site. A música mais votada fecha o Circuito Rock Nacional no sábado, às 11h, na Kiss FM 105.3 de Ribeirão Preto, com o Zé do Rock, e entra na playlist do programa no Spotify.</p>
+              <p className="muted" style={{ fontSize: 16 }}>Para se inscrever: banda brasileira, com música autoral (em português ou inglês) publicada no Spotify e no YouTube.</p>
+              <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
+                <a className="btn btn-red" href="https://www.circuitorocknacional.com.br/inscricao" target="_blank" rel="noopener">Inscrever minha banda</a>
+                <a className="btn btn-line" href="https://www.circuitorocknacional.com.br" target="_blank" rel="noopener">Votar no duelo da semana</a>
+              </div>
+            </div>
+            <a href="https://www.circuitorocknacional.com.br" target="_blank" rel="noopener" aria-label="Site do Circuito Rock Nacional" style={{ display: "flex", justifyContent: "center" }}>
+              <img src="/site/kiss-fm.png" alt="Kiss FM 105.3" loading="lazy" style={{ width: "min(360px, 80%)", height: "auto", display: "block" }} />
+            </a>
+          </div>
+        </section>
+
+        <section className="s s-black rule-top">
           <div className="wrap" style={{ display: "flex", flexDirection: "column", gap: 48 }}>
             <h2 className="disp" style={{ fontSize: "clamp(44px, 5vw, 72px)" }}>O que a gente faz</h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: 36 }}>
