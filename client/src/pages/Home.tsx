@@ -41,8 +41,8 @@ export default function Home() {
           <div className="wrap">
             <div style={{ display: "flex", flexDirection: "column", gap: 24, maxWidth: 600 }}>
               <div style={{ display: "flex", alignItems: "center", gap: 24 }}>
-                <a href="https://www.circuitorocknacional.com.br" target="_blank" rel="noopener" style={{ display: "block", lineHeight: 0, transform: "rotate(-2deg)", boxShadow: "0 10px 28px rgba(0,0,0,.55)" }}>
-                  <img src="/site/circuito-logo.jpg" alt="Circuito Rock Nacional" loading="lazy" style={{ width: 150, height: "auto", display: "block" }} />
+                <a href="https://www.circuitorocknacional.com.br" target="_blank" rel="noopener" style={{ display: "block", lineHeight: 0 }}>
+                  <img src="/site/circuito-logo.png" alt="Circuito Rock Nacional" loading="lazy" style={{ width: 140, height: "auto", display: "block" }} />
                 </a>
                 <img src="/site/kiss-fm.png" alt="Kiss FM 105.3" loading="lazy" style={{ width: 100, height: "auto", display: "block" }} />
               </div>
