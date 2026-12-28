@@ -153,8 +153,8 @@ export default async function middleware(request: Request) {
   // Página do Hard Rock e páginas dos projetos: prévia própria do link.
   if (!isFestivalDomain && contentType.includes("text/html")) {
     if (pathname === "/hardrock") {
-      return withPreview(response, "Rock Ribeirão no Hard Rock Cafe Ribeirão Preto — agenda e história",
-        "Próximos shows com ingresso no Sympla e a história de mais de 180 shows e mais de 55 mil pessoas no Hard Rock Cafe Ribeirão Preto.",
+      return withPreview(response, "Rock Ribeirão no Hard Rock Cafe Ribeirão Preto — a história",
+        "Mais de 180 shows e mais de 55 mil pessoas no Hard Rock Cafe Ribeirão Preto, de 2024 a 2026.",
         `${SITE}/site/share-hardrock.jpg`, `${SITE}/hardrock`);
     }
     const m = pathname.match(/^\/projetos\/([a-z0-9-]+)$/);
