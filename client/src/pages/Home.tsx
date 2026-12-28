@@ -27,21 +27,29 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="circuito" className="s s-black">
-          <div className="wrap" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: 48, alignItems: "center" }}>
-            <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
+        <section id="circuito" className="s s-black circ-dest">
+          <style>{`
+            .rr .circ-dest{position:relative;overflow:hidden;isolation:isolate}
+            .rr .circ-dest picture,.rr .circ-dest picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center;z-index:-2}
+            .rr .circ-dest::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#000 0%,rgba(0,0,0,.92) 38%,rgba(0,0,0,.35) 70%,rgba(0,0,0,.15) 100%)}
+            @media (max-width:760px){.rr .circ-dest::before{background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.82) 45%,rgba(0,0,0,.92) 100%)}}
+          `}</style>
+          <picture aria-hidden="true">
+            <source media="(max-width: 760px)" srcSet="/site/circuito-fundo-mobile.jpg" />
+            <img src="/site/circuito-fundo.jpg" alt="" loading="lazy" />
+          </picture>
+          <div className="wrap">
+            <div style={{ display: "flex", flexDirection: "column", gap: 24, maxWidth: 600 }}>
+              <img src="/site/kiss-fm.png" alt="Kiss FM 105.3" loading="lazy" style={{ width: 110, height: "auto", display: "block" }} />
               <p style={{ fontSize: 17, fontWeight: 800, color: "#ffd23f" }}>Destaque · Kiss FM 105.3 Ribeirão Preto</p>
               <h2 className="disp" style={{ fontSize: "clamp(44px, 5vw, 76px)" }}>Desafio Circuito Rock Nacional</h2>
               <p className="lede">Toda semana duas bandas de rock nacional se enfrentam e o público decide no voto, de segunda a sexta, no site. A música mais votada fecha o Circuito Rock Nacional no sábado, às 11h, na Kiss FM 105.3 de Ribeirão Preto, com o Zé do Rock, e entra na playlist do programa no Spotify.</p>
-              <p className="muted" style={{ fontSize: 16 }}>Para se inscrever: banda brasileira, com música autoral (em português ou inglês) publicada no Spotify e no YouTube.</p>
+              <p style={{ fontSize: 16, color: "#cfcfcf" }}>Para se inscrever: banda brasileira, com música autoral (em português ou inglês) publicada no Spotify e no YouTube.</p>
               <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
                 <a className="btn btn-red" href="https://www.circuitorocknacional.com.br/inscricao" target="_blank" rel="noopener">Inscrever minha banda</a>
                 <a className="btn btn-line" href="https://www.circuitorocknacional.com.br" target="_blank" rel="noopener">Votar no duelo da semana</a>
               </div>
             </div>
-            <a href="https://www.circuitorocknacional.com.br" target="_blank" rel="noopener" aria-label="Site do Circuito Rock Nacional" style={{ display: "flex", justifyContent: "center" }}>
-              <img src="/site/kiss-fm.png" alt="Kiss FM 105.3" loading="lazy" style={{ width: "min(360px, 80%)", height: "auto", display: "block" }} />
-            </a>
           </div>
         </section>
 

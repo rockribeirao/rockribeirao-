@@ -6,7 +6,7 @@ import { ROCK_RISING_NO_AR } from "@/lib/noAr";
 // cada página leva para todas as outras. A página atual aparece marcada na cor dela.
 // Para incluir uma página nova no menu, acrescente um item em PAGES.
 
-export type PageKey = "rr" | "hr" | "proj" | "tnr" | "rise" | "hw" | "hrw" | "contato";
+export type PageKey = "rr" | "hr" | "proj" | "tnr" | "rise" | "hw" | "hrw" | "circ" | "contato";
 
 export const PAGE_COLOR: Record<PageKey, string> = {
   rr: "#ff5533",
@@ -16,6 +16,7 @@ export const PAGE_COLOR: Record<PageKey, string> = {
   rise: "#ffffff",
   hw: "#ff8c1a",
   hrw: "#ff5fa2",
+  circ: "#ffd23f",
   contato: "#ff5533",
 };
 
@@ -52,6 +53,7 @@ const PAGES: Item[] = [
   { key: "hr", label: "Hard Rock", href: () => rr("/hardrock") },
   { key: "hw", label: "Halloween", href: () => rr("/halloween"), until: HALLOWEEN_END },
   { key: "hrw", label: "Hard Rock Weekend", href: () => rr("/hardrockweekend"), until: HRW_END },
+  { key: "circ", label: "Circuito Rock Nacional", href: () => "https://www.circuitorocknacional.com.br" },
   { key: "contato", label: "Contato", href: () => rr("/#contato") },
 ];
 
