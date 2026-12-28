@@ -148,7 +148,7 @@ export default function Home() {
             </div>
             <div className="parc-grid">
               {[
-                ["kiss", "Kiss FM 105.3"], ["school", "School of Rock Ribeirão Preto"], ["north-star", "North Star Concerts"], ["governo-sertaozinho", "Governo de Sertãozinho"], ["dritto", "Dritto Mídia"],
+                ["hard-rock", "Hard Rock Cafe Ribeirão Preto"], ["kiss", "Kiss FM 105.3"], ["school", "School of Rock Ribeirão Preto"], ["north-star", "North Star Concerts"], ["governo-sertaozinho", "Governo de Sertãozinho"], ["dritto", "Dritto Mídia"],
                 ["marquesa", "Cervejaria Marquesa"], ["hotel-comfort", "Comfort Hotel Sertãozinho"], ["apoio-iron", "Iron Suplementos"], ["apoio-memo", "Choppeiras Memo"],
               ].map(([f, alt]) => (
                 <div key={f} className="parc-cell"><img src={`/site/parceiros/${f}.png`} alt={alt} loading="lazy" /></div>
