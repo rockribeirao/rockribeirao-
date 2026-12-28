@@ -55,7 +55,10 @@ export function RRFooter({ extra }: { extra?: ReactNode }) {
             <h3>Rock Ribeirão</h3>
             <ul>
               <li><a href={rrHref("/")}>Início</a></li>
-              <li><a href={rrHref("/hardrock")}>Shows no Hard Rock</a></li>
+              <li><a href={rrHref("/#projetos")}>Projetos</a></li>
+              <li><a href="https://todosnorock.com.br">Todos no Rock</a></li>
+              <li><a href={rrHref("/hardrock")}>Hard Rock</a></li>
+              <li><a href="https://www.circuitorocknacional.com.br">Circuito Rock Nacional</a></li>
               <li><a href={rrHref("/#patrocine")}>Como patrocinar</a></li>
               <li><a href={rrHref("/#contato")}>Contato</a></li>
             </ul>
@@ -65,16 +68,16 @@ export function RRFooter({ extra }: { extra?: ReactNode }) {
             <ul>{projetos.map((p) => <li key={p.slug}><a href={projetoHref(p.slug)}>{p.name}</a></li>)}</ul>
           </div>
           <div>
-            <h3>Hard Rock Cafe</h3>
+            <h3>Festivais e programas</h3>
             <ul>
-              <li><a href={rrHref("/hardrock")}>Agenda e história</a></li>
-              <li><a href={rrHref("/halloween")}>Halloween</a></li>
-              <li><a href={rrHref("/hardrockweekend")}>Hard Rock Weekend</a></li>
-            </ul>
-            <h3 style={{ marginTop: 24 }}>Festivais</h3>
-            <ul>
+              <li><a href="https://todosnorock.com.br">Festival Todos no Rock</a></li>
+              <li><a href="https://www.circuitorocknacional.com.br">Desafio Circuito Rock Nacional</a></li>
+              <li><a href="https://www.circuitorocknacional.com.br/inscricao">Inscreva sua banda</a></li>
               {ROCK_RISING_NO_AR && <li><a href={rrHref("/rockrising")}>Rock Rising</a></li>}
-              <li><a href="https://todosnorock.com.br">Todos no Rock</a></li>
+            </ul>
+            <h3 style={{ marginTop: 24 }}>Hard Rock Cafe</h3>
+            <ul>
+              <li><a href={rrHref("/hardrock#historia")}>Shows de 2024 a 2026</a></li>
             </ul>
           </div>
           <div>
