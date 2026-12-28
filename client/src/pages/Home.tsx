@@ -40,7 +40,12 @@ export default function Home() {
           </picture>
           <div className="wrap">
             <div style={{ display: "flex", flexDirection: "column", gap: 24, maxWidth: 600 }}>
-              <img src="/site/kiss-fm.png" alt="Kiss FM 105.3" loading="lazy" style={{ width: 110, height: "auto", display: "block" }} />
+              <div style={{ display: "flex", alignItems: "center", gap: 24 }}>
+                <a href="https://www.circuitorocknacional.com.br" target="_blank" rel="noopener" style={{ display: "block", lineHeight: 0, transform: "rotate(-2deg)", boxShadow: "0 10px 28px rgba(0,0,0,.55)" }}>
+                  <img src="/site/circuito-logo.jpg" alt="Circuito Rock Nacional" loading="lazy" style={{ width: 150, height: "auto", display: "block" }} />
+                </a>
+                <img src="/site/kiss-fm.png" alt="Kiss FM 105.3" loading="lazy" style={{ width: 100, height: "auto", display: "block" }} />
+              </div>
               <p style={{ fontSize: 17, fontWeight: 800, color: "#ffd23f" }}>Destaque · Kiss FM 105.3 Ribeirão Preto</p>
               <h2 className="disp" style={{ fontSize: "clamp(44px, 5vw, 76px)" }}>Desafio Circuito Rock Nacional</h2>
               <p className="lede">Toda semana duas bandas de rock nacional se enfrentam e o público decide no voto, de segunda a sexta, no site. A música mais votada fecha o Circuito Rock Nacional no sábado, às 11h, na Kiss FM 105.3 de Ribeirão Preto, com o Zé do Rock, e entra na playlist do programa no Spotify.</p>
