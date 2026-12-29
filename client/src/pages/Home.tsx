@@ -25,9 +25,9 @@ export default function Home() {
           .rr .bill-img{width:96px;height:96px;object-fit:cover;flex:none;box-shadow:6px 6px 0 #000}
           .rr .oq-card:hover h3{text-decoration:underline;text-underline-offset:6px}
           .rr .parc-grid{display:flex;flex-wrap:wrap;border-top:1px solid #2a2a2a;border-left:1px solid #2a2a2a}
-          .rr .parc-cell{width:calc(100% / 6);border-right:1px solid #2a2a2a;border-bottom:1px solid #2a2a2a;display:flex;align-items:center;justify-content:center;padding:26px 20px;min-height:130px}
+          .rr .parc-cell{width:20%;border-right:1px solid #2a2a2a;border-bottom:1px solid #2a2a2a;display:flex;align-items:center;justify-content:center;padding:26px 20px;min-height:130px}
           .rr .parc-cell img{max-width:120px;max-height:72px;width:auto;height:auto;object-fit:contain}
-          @media (max-width:1000px){.rr .parc-cell{width:calc(100% / 3)}}@media (max-width:760px){.rr .bill-img{width:64px;height:64px;box-shadow:4px 4px 0 #000}.rr .parc-cell{width:50%;min-height:110px}}
+          @media (max-width:1000px){.rr .parc-cell{width:25%}}@media (max-width:760px){.rr .bill-img{width:64px;height:64px;box-shadow:4px 4px 0 #000}.rr .parc-cell{width:50%;min-height:110px}}
         `}</style>
         <section className="s s-red">
           <div className="wrap" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: 48, alignItems: "center" }}>
@@ -150,7 +150,7 @@ export default function Home() {
               {[
                 ["hard-rock", "Hard Rock Cafe Ribeirão Preto"], ["kiss", "Kiss FM 105.3"], ["school", "School of Rock Ribeirão Preto"], ["north-star", "North Star Concerts"], ["governo-sertaozinho", "Governo de Sertãozinho"], ["dritto", "Dritto Mídia"],
                 ["marquesa", "Cervejaria Marquesa"], ["hotel-comfort", "Comfort Hotel Sertãozinho"], ["apoio-iron", "Iron Suplementos"], ["apoio-memo", "Choppeiras Memo"],
-                ["transamerica", "Transamerica Ribeirão Preto"], ["verace-pizza", "Verace Pizza"], ["matiz-hotel", "Matiz Vilaboim Hotel Ribeirão Preto"], ["taiwan-hotel", "Taiwan Hotel Ribeirão Preto"], ["hotel-jp", "Hotel JP Ribeirão Preto"], ["ibis", "ibis Ribeirão Preto Shopping"], ["sp330", "SP330 Highway to Hops"], ["gin-shewolf", "Gin SheWolf"],
+                ["transamerica", "Transamerica Ribeirão Preto"], ["verace-pizza", "Verace Pizza"], ["matiz-hotel", "Matiz Vilaboim Hotel Ribeirão Preto"], ["taiwan-hotel", "Taiwan Hotel Ribeirão Preto"], ["hotel-jp", "Hotel JP Ribeirão Preto"], ["ibis", "ibis Ribeirão Preto Shopping"], ["sp330", "SP330 Highway to Hops"], ["gin-shewolf", "Gin SheWolf"], ["lacordaire", "Colégio Prof. Lacordaire Sant'Anna"], ["wyndham-garden", "Wyndham Garden Ribeirão Preto"],
               ].map(([f, alt]) => (
                 <div key={f} className="parc-cell"><img src={`/site/parceiros/${f}.png`} alt={alt} loading="lazy" /></div>
               ))}
